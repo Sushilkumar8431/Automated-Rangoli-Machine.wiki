@@ -107,6 +107,18 @@ Also size of dots should be min 5x5 and max 10x10,There should be min 4 and max 
 ### DESIGN.4
 ![](https://i.postimg.cc/BZrkz4Bb/IMG-20220129-WA0002.jpg)
 
+## Pugh chart
+|Design objectives|Weightage|Sushil|Prajwal|Anupama|Mallikarjun|
+|-----------------|---------|------|-------|-------|-----------|
+|Aesthetic|6|+|Datum|-|-|
+|Cost|5|-|Datum|+|+|
+|Safety|8|+|Datum|.|+|
+|Maintenance|8|-|Datum|+|-|
+|Easy to use|7|+|Datum|-|+|
+|+score||21||13|20|
+|-Score||-13||-13|-14|
+|total|34|8||0|6
+
 
 
 
